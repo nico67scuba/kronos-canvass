@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Portafolio multimedia de Andrés Sebastián Sanmartín Palacios - Kronos Studio" name="description"/>
+<title>Andrés Sanmartín | Sanmar Production | Kronos Studio</title>
+<link href="../../estilos.css" rel="stylesheet"/>
+<link href="estilos-personales.css" rel="stylesheet"/>
+</head>
+<body class="pagina-andres">
+<header class="hero-header">
+<p class="marca-personal">SANMAR / PORTAFOLIO MULTIMEDIA</p>
+<h1>Andrés Sanmartín | Sanmar Production</h1>
+<p>Motion Graphics 2D, Diseño Audiovisual e Interfaces Interactivas</p>
+<nav aria-label="Navegación de mi portafolio" class="nav-bar">
+<a href="../../index.html">← Volver al inicio</a>
+<a href="#proyectos">Proyectos</a>
+<a href="#multimedia">Multimedia</a>
+<a class="acceso-canvas" href="#laboratorio-generativo">Mi Canvas</a>
+<a href="#contacto">Contacto</a>
+<a href="#redes-sociales">Mis redes</a></nav>
+</header>
+<main class="container">
+<section id="identidad">
+<h2>Identidad Creativa</h2>
+<div class="perfil-grid">
+<div>
+<img alt="Fotografía de Andrés Sebastián Sanmartín Palacios" src="imagenes/perfil.jpg"/>
+</div>
+<div>
+<h3>Andrés Sebastián Sanmartín Palacios</h3>
+<p>Soy estudiante de Diseño Multimedia en la Universidad Politécnica Salesiana, en Cuenca. Me interesa combinar identidad visual, diseño audiovisual y comunicación de marcas para desarrollar proyectos creativos.</p>
+<p>Actualmente soy <strong>uno de los creadores de Morlakos</strong>, una marca de ropa urbana, y <strong>responsable de marketing de Angel Estudio</strong>, un gabinete de belleza especializado en trabajos de cabello y uñas.</p>
+<p><strong>Enfoque creativo:</strong> branding, comunicación visual, contenido multimedia y programación creativa.</p>
+<p class="perfil-habilidades"><strong>Habilidades:</strong> diseño de identidad, contenido para redes, edición audiovisual, diseño de interfaces y JavaScript básico.</p></div>
+</div>
+</section>
+<section id="proyectos">
+<h2>Mis Trabajos Creativos</h2>
+<p class="seccion-intro">Estos son tres trabajos relacionados con mis intereses en marcas, comunicación visual y programación creativa.</p>
+<div aria-label="Filtrar trabajos creativos" class="filtro-proyectos" role="group">
+<button aria-pressed="true" class="filtro-activo" data-filtro="todos" type="button">Todos (3)</button>
+<button aria-pressed="false" data-filtro="marcas" type="button">Marcas (2)</button>
+<button aria-pressed="false" data-filtro="codigo" type="button">Código (1)</button>
+</div>
+<p aria-live="polite" class="estado-filtro" id="estadoFiltro">Mostrando los 3 proyectos.</p>
+
+<div class="grid-cards">
+<article class="card marca-proyecto" data-proyecto="marca" data-tipo="marcas">
+<div>
+<figure class="proyecto-logo">
+<img alt="Logotipo blanco de Morlakos con estrella, sobre fondo negro" loading="lazy" src="imagenes/morlakos-logo.jpg"/>
+<figcaption>Morlakos · Ropa urbana / streetwear</figcaption>
+</figure>
+<p class="rol-proyecto">Cocreador de la marca</p>
+<h3>Morlakos</h3>
+<p>Soy uno de los creadores de <strong>Morlakos</strong>, una marca de ropa urbana de Cuenca, Ecuador. Su propuesta se enfoca en prendas y una identidad visual inspiradas en el estilo streetwear.</p>
+</div>
+<div class="proyecto-redes"><h4>Encuentra la marca en redes</h4><p class="cuentas-redes">Instagram: morla_kos · TikTok: morla_kos · Facebook: Morla kos</p><div aria-label="Redes sociales oficiales de la marca" class="social-proyecto"><a aria-label="Instagram: morla_kos" class="social-proyecto-link" href="https://www.instagram.com/morla_kos/" rel="noopener noreferrer" target="_blank"><span aria-hidden="true" class="social-icon">IG</span><span>Instagram</span></a><a aria-label="TikTok: morla_kos" class="social-proyecto-link" href="https://www.tiktok.com/@morla_kos" rel="noopener noreferrer" target="_blank"><span aria-hidden="true" class="social-icon">♪</span><span>TikTok</span></a><a aria-label="Facebook: Morla kos" class="social-proyecto-link" href="https://www.facebook.com/morla.kos.2025?locale=es_LA" rel="noopener noreferrer" target="_blank"><span aria-hidden="true" class="social-icon">f</span><span>Facebook</span></a></div></div></article>
+<article class="card marca-proyecto" data-proyecto="marca" data-tipo="marcas">
+<div>
+<figure class="proyecto-logo">
+<img alt="Logotipo dorado de Principessa by Angel Estudio con corona y alas sobre fondo negro" loading="lazy" src="imagenes/angel-estudio-logo.png"/>
+<figcaption>Angel Estudio · Gabinete de belleza</figcaption>
+</figure>
+<p class="rol-proyecto">Responsable de marketing</p>
+<h3>Angel Estudio</h3>
+<p>Estoy a cargo del <strong>marketing de Angel Estudio</strong>, un gabinete de belleza especializado en todo tipo de servicios para <strong>cabello y uñas</strong>. Mi trabajo se relaciona con la comunicación y difusión de su marca y servicios.</p>
+<div class="marca-perfil-social"><a aria-label="Abrir perfil de Instagram de Angel Estudio" class="marca-avatar-link" href="https://www.instagram.com/angel_estudio25/" rel="noopener noreferrer" target="_blank"><img alt="Imagen de marca de Principessa by Angel Estudio" class="marca-avatar" loading="lazy" src="imagenes/angel-estudio-logo.png"/></a><div class="marca-perfil-texto"><p class="marca-perfil-caption">Perfil de Instagram</p><a href="https://www.instagram.com/angel_estudio25/" rel="noopener noreferrer" target="_blank">@angel_estudio25 ↗</a><p class="marca-perfil-ayuda">Imagen de marca como referencia del perfil.</p></div></div></div>
+<div class="proyecto-redes"><h4>Encuentra la marca en redes</h4><p class="cuentas-redes">Instagram: angel_estudio25 · TikTok: angel.estudio.bypaolapal · Facebook: AnGel Estudio by Paola Palacios</p><div aria-label="Redes sociales oficiales de la marca" class="social-proyecto"><a aria-label="Instagram: angel_estudio25" class="social-proyecto-link" href="https://www.instagram.com/angel_estudio25/" rel="noopener noreferrer" target="_blank"><span aria-hidden="true" class="social-icon">IG</span><span>Instagram</span></a><a aria-label="TikTok: angel.estudio.bypaolapal" class="social-proyecto-link" href="https://www.tiktok.com/@angel.estudio.bypaolapal?lang=es" rel="noopener noreferrer" target="_blank"><span aria-hidden="true" class="social-icon">♪</span><span>TikTok</span></a><a aria-label="Facebook: AnGel Estudio by Paola Palacios" class="social-proyecto-link" href="https://www.facebook.com/profile.php?id=61571796007482&amp;locale=es_LA" rel="noopener noreferrer" target="_blank"><span aria-hidden="true" class="social-icon">f</span><span>Facebook</span></a></div></div></article>
+<article class="card marca-proyecto proyecto-codigo" data-proyecto="canvas" data-tipo="codigo">
+<div>
+<figure class="proyecto-logo proyecto-canvas-imagen">
+<img alt="Ejemplo de composición Pulso Visual: figuras geométricas de colores sobre fondo degradado" loading="lazy" src="imagenes/pulso-visual-preview.png"/>
+<figcaption>Pulso Visual · Programación creativa</figcaption>
+</figure>
+<p class="rol-proyecto">Proyecto personal de diseño interactivo</p>
+<h3>Pulso Visual</h3>
+<p>Desarrollé un generador de composiciones con <strong>JavaScript y Canvas</strong>. Dibuja círculos, cuadrados y líneas, permite cambiar entre dos paletas y guardar el resultado como PNG.</p>
+</div>
+<div class="proyecto-redes">
+<h4>Explora el proyecto</h4>
+<p class="cuentas-redes">Cada vez que presionas «Generar» se crea una composición diferente.</p>
+<a class="enlace-proyecto boton-proyecto-canvas" href="#laboratorio-generativo">Abrir mi Canvas</a>
+</div>
+</article></div>
+</section>
+<section id="multimedia">
+<h2>Experiencia Multimedia</h2>
+<p>La pista de audio ambiental (ambiente.wav) representa la atmósfera sonora minimalista que utilizo en mis introducciones audiovisuales, mientras que el video (presentacion.webm) muestra una prueba de movimiento orbital continuo aplicado a gráficos vectoriales.</p>
+<div class="media-grid">
+<div class="media-box">
+<h3>Paisaje Sonoro Original (Audio HTML5)</h3>
+<p>Escucha una muestra de diseño sonoro ambiental creada para el portafolio:</p>
+<audio controls="">
+<source src="audio/ambiente.wav" type="audio/wav"/>
+                        Tu navegador no soporta el elemento de audio HTML5.
+                    </audio>
+</div>
+<div class="media-box">
+<h3>Demo Visual en Movimiento (Video HTML5)</h3>
+<p>Reproduce la pieza de animación geométrica de presentación:</p>
+<video controls="" width="480">
+<source src="videos/presentacion.webm" type="video/webm"/>
+                        Tu navegador no soporta el elemento de video HTML5.
+                    </video>
+</div>
+</div>
+</section>
+<section id="laboratorio-generativo">
+<p class="canvas-etiqueta">MI LABORATORIO GENERATIVO</p>
+<h2 class="titulo-canvas">Pulso Visual</h2>
+<p>Una composición de formas geométricas inspirada en el ritmo y el diseño audiovisual.
+               Presiona Generar para crear otra combinación de figuras y colores.</p>
+<div class="canvas-contenedor">
+<div class="canvas-dibujo">
+<canvas aria-label="Composición gráfica sin texto, creada con círculos, cuadrados y líneas" height="520" id="miCanvas" width="900">
+                        Tu navegador no admite Canvas.
+                    </canvas>
+</div>
+<div class="canvas-controles">
+<h3>Panel creativo</h3>
+<p>Elige colores, genera otro afiche o guárdalo.</p>
+<button class="seleccionada" id="paleta1" type="button">Paleta neón</button>
+<button id="paleta2" type="button">Paleta pastel</button>
+<button id="generar" type="button">Generar nueva composición</button>
+<button id="guardar" type="button">Guardar PNG</button>
+<p aria-live="polite" id="mensajeCanvas">Composición lista.</p>
+</div>
+</div>
+<p class="canvas-instrucciones"><strong>Cómo usar:</strong> selecciona una paleta, haz clic en Generar y, cuando te guste el resultado, presiona Guardar PNG.</p>
+</section><section aria-labelledby="titulo-proceso" id="proceso-prototipo">
+<p class="proceso-etiqueta">TAREA 10 · PLAN DE DESARROLLO PERSONAL</p>
+<h2 id="titulo-proceso">Cómo construí mi portafolio</h2>
+<p>Mi parte de KRONOS STUDIO reúne mi presentación, tres proyectos, recursos multimedia, contacto y una composición interactiva. Organicé el trabajo con herramientas que aprendimos en clase.</p>
+<div class="tecnologias-grid">
+<article class="tecnologia-card"><h3>HTML5</h3><p>Organiza el perfil, los proyectos, el audio, el video, el formulario y el Canvas.</p></article>
+<article class="tecnologia-card"><h3>CSS</h3><p>Da a mi página un estilo propio, con colores claros, acentos coral y una distribución adaptable.</p></article>
+<article class="tecnologia-card"><h3>JavaScript</h3><p>Permite filtrar los proyectos, generar otros diseños y cambiar sus colores. El formulario muestra una confirmación de prueba.</p></article>
+<article class="tecnologia-card"><h3>Canvas</h3><p>Dibuja figuras geométricas con posiciones y tamaños aleatorios. La composición se puede guardar como imagen PNG.</p></article>
+</div>
+<h3 class="subtitulo-proceso">Estado de mi parte</h3>
+<p class="estado-desarrollo"><strong>Implementado:</strong> portafolio, tres proyectos, multimedia, filtro, formulario de prueba y «Pulso Visual». <strong>Por comprobar:</strong> la actualización de esta versión en GitHub Pages.</p>
+<h3 class="subtitulo-proceso">Tres mejoras que planifico</h3>
+<ol class="lista-mejoras">
+<li><strong>Mejorar la presentación de proyectos.</strong> Agregar más imágenes y explicar mejor cada proceso. <span>Responsable: Andrés · Resultado: trabajos más completos.</span></li>
+<li><strong>Ampliar Pulso Visual.</strong> Incorporar más variaciones sin complicar los controles. <span>Responsable: Andrés · Resultado: composiciones más variadas.</span></li>
+<li><strong>Probar la experiencia en distintos dispositivos.</strong> Revisar legibilidad, teclado y tamaños de pantalla. <span>Responsable: Andrés · Resultado: navegación más cómoda.</span></li>
+</ol>
+</section>
+<section id="contacto">
+<h2>Formulario de Contacto y Colaboración</h2>
+<p class="aviso-demo">
+<strong>Nota:</strong> Este formulario es estrictamente demostrativo para fines académicos. 
+                No almacena datos ni envía mensajes reales; utilice únicamente datos ficticios.
+            </p>
+<form action="#" class="contact-form" id="formularioContacto" method="get">
+<div class="form-group">
+<label for="nombre">Nombre del visitante:</label>
+<input id="nombre" name="nombre" placeholder="Ej. Camila Mendoza" required="" type="text"/>
+</div>
+<div class="form-group">
+<label for="correo">Correo electrónico:</label>
+<input id="correo" name="correo" placeholder="Ej. visitante@ejemplo.com" required="" type="email"/>
+</div>
+<div class="form-group">
+<label for="tipo-proyecto">Tipo de proyecto de interés:</label>
+<select id="tipo-proyecto" name="tipo-proyecto" required="">
+<option value="">-- Seleccione una opción --</option>
+<option value="motion">Animación y Motion Graphics</option>
+<option value="ilustracion">Ilustración Digital y Arte Conceptual</option>
+<option value="web">Diseño de Interfaz Web Multimedia</option>
+<option value="audio-video">Producción Audiovisual y Sonora</option>
+</select>
+</div>
+<div class="form-group">
+<label>Modalidad de colaboración:</label>
+<div class="radio-group">
+<label class="radio-option">
+<input name="modalidad" required="" type="radio" value="remoto"/> Trabajo Remoto
+                        </label>
+<label class="radio-option">
+<input name="modalidad" type="radio" value="presencial"/> Presencial (Cuenca)
+                        </label>
+<label class="radio-option">
+<input name="modalidad" type="radio" value="hibrido"/> Modalidad Híbrida
+                        </label>
+</div>
+</div>
+<div class="form-group">
+<label for="mensaje">Mensaje o descripción de la propuesta:</label>
+<textarea id="mensaje" name="mensaje" placeholder="Escribe aquí los detalles ficticios de tu proyecto..." required="" rows="4"></textarea>
+</div>
+<button type="submit">Enviar propuesta demostrativa</button>
+<p aria-live="polite" class="mensaje-formulario" id="estadoFormulario" role="status"></p></form>
+</section>
+</main>
+<footer class="footer-personal" id="redes-sociales">
+<div class="footer-personal-inner">
+<div class="footer-presentacion">
+<p class="footer-eyebrow">SANMAR / CONECTEMOS</p>
+<h2>¿Creamos algo juntos?</h2>
+<p>Diseño multimedia, identidad visual y comunicación para marcas. Encuéntrame en redes o escríbeme para colaborar.</p>
+<a class="footer-regreso" href="../../index.html">← Volver a KRONOS STUDIO</a>
+</div>
+<div class="footer-canales">
+<div class="footer-grupo">
+<h3>Redes sociales</h3>
+<a href="https://www.instagram.com/sanmar_rrrr/" rel="noopener noreferrer" target="_blank"><span class="red-icon">IG</span><span>Instagram <strong>@sanmar_rrrr</strong></span><span aria-hidden="true" class="red-flecha">↗</span></a>
+<a href="https://www.tiktok.com/@sanmar.ahah" rel="noopener noreferrer" target="_blank"><span class="red-icon">♪</span><span>TikTok <strong>@sanmar.ahah</strong></span><span aria-hidden="true" class="red-flecha">↗</span></a>
+</div>
+<div class="footer-grupo">
+<h3>Contacto directo</h3>
+<a href="mailto:andysebassanpal@gmail.com"><span class="red-icon">@</span><span>Correo <strong>andysebassanpal@gmail.com</strong></span><span aria-hidden="true" class="red-flecha">↗</span></a>
+<a href="tel:+593995601601"><span class="red-icon">☎</span><span>Teléfono <strong>+593 99 560 1601</strong></span><span aria-hidden="true" class="red-flecha">↗</span></a>
+</div>
+</div>
+</div>
+<div class="footer-legal"><span>© 2026 Andrés Sebastián Sanmartín Palacios · Portafolio personal</span><span>Diseño Multimedia · UPS Cuenca</span></div>
+</footer>
+<script src="canvas.js"></script>
+</body>
+</html>

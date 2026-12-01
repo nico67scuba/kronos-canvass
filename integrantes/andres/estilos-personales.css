@@ -1,0 +1,612 @@
+.pagina-andres {
+    background: #f5f1ed;
+    color: #263144;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.pagina-andres .hero-header {
+    background: radial-gradient(circle at 90% 20%, #374460 0, transparent 38%),
+                linear-gradient(120deg, #17263b, #28213c);
+    border-bottom: 5px solid #ef896d;
+    padding: 60px max(24px, calc((100vw - 1050px) / 2));
+    text-align: left;
+}
+
+.pagina-andres .marca-personal {
+    color: #ffb39d;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin: 0 0 14px;
+}
+
+.pagina-andres .hero-header h1 {
+    color: #fff9f5;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.15;
+    letter-spacing: -1px;
+    max-width: 750px;
+}
+
+.pagina-andres .hero-header > p:not(.marca-personal) {
+    color: #e3dce2;
+    margin: 0 0 26px;
+    max-width: 720px;
+}
+
+.pagina-andres .nav-bar {
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.pagina-andres .nav-bar a {
+    background: transparent;
+    color: #fff7f2;
+    border: 1px solid #867f91;
+    border-radius: 30px;
+    padding: 9px 16px;
+    font-size: 0.9rem;
+}
+
+.pagina-andres .nav-bar .acceso-canvas {
+    background: #ffb39d;
+    border-color: #ffb39d;
+    color: #17263b;
+    font-weight: 700;
+}
+
+.pagina-andres .nav-bar a:hover,
+.pagina-andres .nav-bar a:focus-visible {
+    background: #ef896d;
+    border-color: #ef896d;
+    color: #17263b;
+}
+
+.pagina-andres .container {
+    max-width: 1100px;
+    padding-top: 42px;
+}
+
+.pagina-andres section {
+    background: #fffdfb;
+    border: 1px solid #e9e2dc;
+    border-radius: 16px;
+    box-shadow: 0 7px 24px rgba(30, 39, 57, 0.05);
+    padding: 32px;
+    margin-bottom: 28px;
+}
+
+.pagina-andres h2 {
+    color: #243047;
+    border-bottom: 2px solid #f2ded7;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.pagina-andres h3 {
+    color: #9b4e63;
+}
+
+.pagina-andres .perfil-grid img {
+    border: 3px solid #ef896d;
+    border-radius: 16px;
+}
+
+.pagina-andres .card,
+.pagina-andres figure,
+.pagina-andres .media-box {
+    background: #fcf8f5;
+    border: 1px solid #e9e1d9;
+    border-radius: 12px;
+}
+
+.pagina-andres .card {
+    text-align: left;
+}
+
+.pagina-andres .card p,
+.pagina-andres figcaption {
+    color: #5a6474;
+}
+
+.pagina-andres .card img,
+.pagina-andres figure img {
+    border-radius: 8px;
+    border-color: #eadfd7;
+}
+
+.pagina-andres input[type="text"],
+.pagina-andres input[type="email"],
+.pagina-andres select,
+.pagina-andres textarea,
+.pagina-andres .radio-group {
+    background: #fff;
+    border: 1px solid #d8d1d0;
+    color: #253047;
+}
+
+.pagina-andres .form-group label {
+    color: #253047;
+}
+
+.pagina-andres input:focus,
+.pagina-andres select:focus,
+.pagina-andres textarea:focus {
+    border-color: #bf6273;
+}
+
+.pagina-andres .aviso-demo {
+    background: #fff3e6;
+    border-left-color: #dc8750;
+    color: #84512d;
+}
+
+.pagina-andres button[type="submit"] {
+    background: #243047;
+    color: #fff;
+}
+
+.pagina-andres button[type="submit"]:hover {
+    background: #9b4e63;
+}
+
+.pagina-andres #laboratorio-generativo {
+    background: #1b2940;
+    border: 1px solid #31435d;
+    color: #edf1fa;
+}
+
+.pagina-andres #laboratorio-generativo h2 {
+    color: #fff7f2;
+    border-bottom-color: #41506a;
+}
+
+.pagina-andres #laboratorio-generativo h3 {
+    color: #ffb39d;
+}
+
+.pagina-andres #laboratorio-generativo > p {
+    color: #d1dbe9;
+    margin-bottom: 18px;
+}
+
+.pagina-andres .canvas-contenedor {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 220px;
+    gap: 18px;
+    align-items: start;
+}
+
+.pagina-andres .canvas-dibujo {
+    overflow: hidden;
+    border: 1px solid #465873;
+    border-radius: 10px;
+    background: #0a1424;
+}
+
+.pagina-andres #miCanvas {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.pagina-andres .canvas-controles {
+    background: #25364f;
+    padding: 18px;
+    border: 1px solid #415373;
+    border-radius: 10px;
+}
+
+.pagina-andres .canvas-controles p {
+    color: #d1dbe9;
+    font-size: 0.91rem;
+    margin-bottom: 12px;
+}
+
+.pagina-andres .canvas-controles button {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 11px 8px;
+    border: 1px solid #ffb39d;
+    border-radius: 7px;
+    background: transparent;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.pagina-andres .canvas-controles button:hover,
+.pagina-andres .canvas-controles button:focus-visible,
+.pagina-andres .canvas-controles button.seleccionada {
+    background: #ffb39d;
+    color: #17263b;
+}
+
+.pagina-andres .canvas-instrucciones {
+    margin-top: 15px;
+}
+
+.pagina-andres footer {
+    background: #17263b;
+    color: #dfe5ee;
+    border-top: 3px solid #ef896d;
+}
+
+.pagina-andres footer a {
+    color: #ffb39d;
+}
+
+@media (max-width: 760px) {
+    .pagina-andres .hero-header {
+        padding: 40px 20px;
+    }
+
+    .pagina-andres section {
+        padding: 22px 17px;
+    }
+
+    .pagina-andres .canvas-contenedor {
+        grid-template-columns: 1fr;
+    }
+}
+
+.pagina-andres #laboratorio-generativo .canvas-etiqueta {
+    color: #ffb39d;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 7px;
+}
+
+.pagina-andres #laboratorio-generativo .titulo-canvas {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    border-bottom: none;
+    margin-bottom: 8px;
+    padding-bottom: 0;
+}
+
+.pagina-andres #laboratorio-generativo {
+    scroll-margin-top: 20px;
+}
+
+/* Proyectos de marca: los logotipos se muestran completos. */
+.pagina-andres .marca-proyecto {
+    gap: 14px;
+}
+.pagina-andres .marca-proyecto h3 {
+    margin: 9px 0;
+    color: #243047;
+    font-size: 1.4rem;
+}
+.pagina-andres .marca-proyecto .proyecto-logo {
+    padding: 12px;
+    background: #101010;
+    border-color: #272727;
+}
+.pagina-andres .marca-proyecto .proyecto-logo img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    max-height: none;
+    object-fit: contain;
+    object-position: center;
+    border: 0;
+    background: #000;
+}
+.pagina-andres .marca-proyecto .proyecto-logo figcaption {
+    color: #e9e4df;
+    padding-top: 8px;
+}
+.pagina-andres .marca-proyecto .rol-proyecto {
+    display: inline-block;
+    color: #92495c;
+    font-weight: 700;
+    font-size: .85rem;
+    letter-spacing: .02em;
+    margin-bottom: 3px;
+}
+.pagina-andres .marca-proyecto .enlace-proyecto {
+    color: #7c3f53;
+    font-weight: 700;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+.pagina-andres .marca-proyecto .enlace-proyecto:hover {
+    color: #b04c62;
+}
+.pagina-andres .marca-proyecto .proyecto-nota {
+    font-size: .82rem;
+    margin-top: 9px;
+}
+.pagina-andres #identidad .perfil-grid img {
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center 30%;
+}
+@media (max-width: 540px) {
+    .pagina-andres .marca-proyecto .proyecto-logo img {
+        height: 185px;
+    }
+}
+
+
+/* Contactos y redes de los proyectos */
+.pagina-andres .proyecto-redes {
+    margin-top: auto;
+    padding-top: 18px;
+    border-top: 1px solid #e7ded8;
+}
+.pagina-andres .proyecto-redes h4 {
+    color: #243047;
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+.pagina-andres .proyecto-redes .cuentas-redes {
+    font-size: 0.78rem;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+    color: #72727d;
+    margin-bottom: 11px;
+}
+.pagina-andres .social-proyecto {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.pagina-andres .social-proyecto-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 11px;
+    color: #263144;
+    border: 1px solid #e2d4cd;
+    border-radius: 8px;
+    text-decoration: none;
+    background: #fff;
+    font-size: 0.82rem;
+    font-weight: 650;
+    transition: background .2s, border-color .2s;
+}
+.pagina-andres .social-proyecto-link:hover,
+.pagina-andres .social-proyecto-link:focus-visible {
+    background: #fff0eb;
+    border-color: #df947c;
+}
+.pagina-andres .social-icon {
+    color: #aa4e65;
+    font-size: 0.82rem;
+    min-width: 17px;
+    text-align: center;
+}
+.pagina-andres .marca-perfil-social {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 12px;
+    background: #f6efec;
+    border: 1px solid #eadbd4;
+}
+.pagina-andres .marca-avatar-link {
+    width: 78px;
+    height: 78px;
+    padding: 6px;
+    flex: 0 0 78px;
+    border: 2px solid #cb8b70;
+    border-radius: 50%;
+    background: #0c0b0b;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+}
+.pagina-andres .marca-perfil-social .marca-avatar {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border: 0;
+    margin: 0;
+    border-radius: 0;
+}
+.pagina-andres .marca-perfil-caption {
+    color: #7a5763;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: .72rem;
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+}
+.pagina-andres .marca-perfil-texto a {
+    color: #8f4055;
+    font-weight: 750;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+.pagina-andres .marca-perfil-texto a:hover { text-decoration: underline; }
+.pagina-andres .marca-perfil-ayuda {
+    color: #70717d;
+    font-size: .72rem;
+    margin: 3px 0 0;
+}
+
+/* Pie de página personalizado */
+.pagina-andres .footer-personal {
+    background: #17263b;
+    color: #e4e9f0;
+    border-top: 4px solid #ef896d;
+    padding: 46px 24px 0;
+}
+.pagina-andres .footer-personal-inner {
+    max-width: 1080px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: clamp(24px, 5vw, 70px);
+}
+.pagina-andres .footer-eyebrow {
+    color: #ffb39d;
+    font-weight: 800;
+    font-size: .72rem;
+    letter-spacing: 2.4px;
+    margin-bottom: 10px;
+}
+.pagina-andres .footer-presentacion h2 {
+    color: #fff9f5;
+    font-size: clamp(1.8rem, 3vw, 2.3rem);
+    border: 0;
+    padding: 0;
+    margin: 0 0 12px;
+}
+.pagina-andres .footer-presentacion > p:not(.footer-eyebrow) {
+    color: #c7d2e1;
+    max-width: 390px;
+    margin-bottom: 25px;
+}
+.pagina-andres .footer-regreso {
+    display: inline-flex;
+    padding: 10px 15px;
+    color: #ffb39d;
+    text-decoration: none;
+    border: 1px solid #826e74;
+    border-radius: 10px;
+    font-size: .87rem;
+}
+.pagina-andres .footer-regreso:hover { background: #2d3f55; }
+.pagina-andres .footer-canales {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+.pagina-andres .footer-grupo h3 {
+    color: #ffb39d;
+    font-size: .94rem;
+    margin-bottom: 14px;
+}
+.pagina-andres .footer-grupo > a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 9px;
+    margin-bottom: 7px;
+    border: 1px solid #40516a;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #c8d0dc;
+    font-size: .8rem;
+    min-width: 0;
+    transition: background .2s ease;
+}
+.pagina-andres .footer-grupo > a:hover,
+.pagina-andres .footer-grupo > a:focus-visible {
+    background: #2e415a;
+}
+.pagina-andres .footer-grupo > a > span:nth-child(2) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.pagina-andres .footer-grupo > a strong {
+    display: block;
+    color: #fff9f5;
+    font-size: .83rem;
+    font-weight: 650;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+.pagina-andres .red-icon {
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    background: #34435a;
+    border-radius: 8px;
+    color: #ffb39d;
+    font-weight: 800;
+    font-size: 12px;
+}
+.pagina-andres .red-flecha { margin-left: auto; color: #ffb39d; }
+.pagina-andres .footer-legal {
+    max-width: 1080px;
+    margin: 36px auto 0;
+    border-top: 1px solid #374760;
+    padding: 17px 0 20px;
+    color: #adb8c8;
+    font-size: .75rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+@media (max-width: 900px) {
+    .pagina-andres .footer-personal-inner { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+    .pagina-andres .footer-canales { grid-template-columns: 1fr; }
+    .pagina-andres .footer-personal { padding: 34px 19px 0; }
+}
+
+.pagina-andres .footer-personal { text-align: left; }
+.pagina-andres .footer-canales { grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr); }
+@media (max-width: 620px) {
+    .pagina-andres .footer-canales { grid-template-columns: 1fr; }
+}
+
+/* Proyectos y filtro interactivo */
+.pagina-andres .perfil-habilidades { margin-top: 10px; }
+.pagina-andres .seccion-intro { color: #616b79; max-width: 760px; }
+.pagina-andres #proyectos .grid-cards {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    align-items: stretch;
+}
+.pagina-andres #proyectos .grid-cards > .card[hidden] { display: none !important; }
+.pagina-andres .filtro-proyectos { display: flex; flex-wrap: wrap; gap: 9px; margin: 17px 0 5px; }
+.pagina-andres .filtro-proyectos button {
+    background: #fff9f5; border: 1px solid #dbccc6; border-radius: 50px;
+    color: #263144; padding: 8px 16px; font: inherit; font-size: .89rem;
+    cursor: pointer; transition: background .2s, border-color .2s;
+}
+.pagina-andres .filtro-proyectos button:hover,
+.pagina-andres .filtro-proyectos button:focus-visible,
+.pagina-andres .filtro-proyectos button.filtro-activo {
+    background: #263144; color: #fff; border-color: #263144;
+}
+.pagina-andres .estado-filtro { font-size: .78rem; color: #737784; margin-bottom: 10px; }
+.pagina-andres .proyecto-canvas-imagen { background: #101b2c; border-color: #35465e; }
+.pagina-andres .proyecto-canvas-imagen img {
+    background: #0a1424; object-fit: contain; height: 230px;
+}
+.pagina-andres .boton-proyecto-canvas {
+    display: inline-block; padding: 10px 14px; background: #243047; color: #fff !important;
+    border-radius: 8px; text-decoration: none; font-size: .88rem;
+}
+.pagina-andres .boton-proyecto-canvas:hover,
+.pagina-andres .boton-proyecto-canvas:focus-visible { background: #9b4e63; }
+
+/* Explicación breve del prototipo individual */
+.pagina-andres #proceso-prototipo { border-left: 4px solid #ef896d; }
+.pagina-andres .proceso-etiqueta { color: #a35565; letter-spacing: 1.4px; font-size: .77rem; font-weight: 800; }
+.pagina-andres .tecnologias-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px; margin: 21px 0;
+}
+.pagina-andres .tecnologia-card {
+    border-radius: 11px; background: #f8f4f1; border: 1px solid #eadfd9; padding: 17px;
+}
+.pagina-andres .tecnologia-card h3 { color: #9b4e63; font-size: 1rem; margin: 0 0 6px; }
+.pagina-andres .tecnologia-card p { font-size: .91rem; color: #576271; margin: 0; }
+.pagina-andres .subtitulo-proceso { color: #243047; font-size: 1.08rem; margin: 19px 0 8px; }
+.pagina-andres .estado-desarrollo { background: #f4f8f7; border-left: 3px solid #5b9d94; padding: 13px; }
+.pagina-andres .lista-mejoras { padding-left: 23px; margin-top: 9px; }
+.pagina-andres .lista-mejoras li { padding-left: 4px; margin-bottom: 11px; }
+.pagina-andres .lista-mejoras span { display: block; color: #6c7481; font-size: .85rem; }
+.pagina-andres .mensaje-formulario { color: #236e63; font-size: .9rem; font-weight: 650; }
+.pagina-andres a:focus-visible,
+.pagina-andres button:focus-visible { outline: 3px solid #f4ae91; outline-offset: 3px; }
+@media (max-width: 630px) {
+    .pagina-andres .tecnologias-grid { grid-template-columns: 1fr; }
+    .pagina-andres .filtro-proyectos button { flex: 1 0 auto; }
+    .pagina-andres .proyecto-canvas-imagen img { height: 185px; }
+}
